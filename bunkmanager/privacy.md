@@ -1,6 +1,6 @@
 # Bunk Manager privacy policy
 
-_Effective 4 December 2026_
+_Effective 8 December 2026_
 
 ## In short
 
@@ -41,7 +41,7 @@ Android grants all of these when you install the app; none of them give access t
 
 ## Ads
 
-Bunk Manager is free and shows ads from Google AdMob: a few cards marked "Ad" on the Home and Minimum screens, and occasionally a full-screen ad after you add a subject. No ads appear on your first day of use.
+Bunk Manager is free and shows ads from Google AdMob: a few cards marked "Ad" on the Home and Minimum screens, and occasionally a full-screen ad after you add a subject.
 
 To show and measure ads, Google's ad service may collect your device's advertising ID, IP address, general location derived from it, device information and how you interact with ads. This is collected by Google, not by Bunk Manager, and is handled under Google's privacy policy (policies.google.com/privacy) and its policy on ads in partner apps (policies.google.com/technologies/partner-sites).
 
